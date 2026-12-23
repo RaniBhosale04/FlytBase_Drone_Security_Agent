@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env/
+
+# YOLO model weights
+*.pt
+
+# Generated database
+data/*.db
+
+# Backup files
+app_backup.py
+
+# Streamlit secrets
+.streamlit/secrets.toml
